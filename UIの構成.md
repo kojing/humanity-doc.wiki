@@ -48,3 +48,10 @@ ex：ゲーム中オプション画面を表示するとアイテムなどのUI�
 
 上記の機能を廃した、特に制約なく表示非表示をできるようにしています。
 
+
+***
+
+UIMasterController -> 
+UIBaseController(InGameUI, CommonUIなど)-> 
+UIBasePanel(Module)Behaviour（各UI）->
+ UIBasePanel(Module)
