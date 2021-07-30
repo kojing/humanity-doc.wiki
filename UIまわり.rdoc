@@ -1,5 +1,5 @@
 == UIMasterController
-ゲームに必要なUIの追加（削除）と画面に合わせた表示非表示の管理を担う。
+ゲームに必要なUIの追加（削除）と画面に合わせた表示非表示の管理を担う。  
 初期画面をどうするかもUserRoleを見て判定している。
 
 * InGameUI：ゲーム中表示する
@@ -16,7 +16,8 @@ InGameUIプレファブなど各グループを管理している。
 AwakeのタイミングがオブジェクトのSetActiveまわりでまちまちなので、配下にいるコンポーネントの初期化を担う。
 
 * SetListner / RemoveListner
-Enable Disable のタイミングで問題ないイベントのリスナー管理。Initializeのタイミングで必要なリスナーはDestroyで破棄するようにしている
+Enable Disable のタイミングで問題ないイベントのリスナー管理。  
+Initializeのタイミングで必要なリスナーはDestroyで破棄するようにしている
 
 
 == UIBasePanel / UIBaseModule
