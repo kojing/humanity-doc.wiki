@@ -22,7 +22,7 @@ InGameUI、CommonUI、InTitleUI、それぞれに継承クラスを配置。　�
 * Initialize  
 AwakeのタイミングがオブジェクトのSetActiveまわりでまちまちなので、配下にいるコンポーネントの初期化を担う。
 
-* SetListner / RemoveListner
+* SetListner / RemoveListner  
 Enable Disable のタイミングで問題ないイベントのリスナー管理。  
 Initializeのタイミングで必要なリスナーはDestroyで破棄するようにしている
 
