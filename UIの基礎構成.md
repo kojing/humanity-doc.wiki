@@ -1,7 +1,8 @@
 ## UIMasterController
-ゲームに必要なUIの追加（削除）と画面に合わせた表示非表示の管理を担う。  
+遷移時に必要なUIの追加（削除）と画面に合わせた表示非表示の管理を担う。  
 初期画面をどうするかもUserRoleを見て判定している。　　
 VR時は下記のセットをVR用のプレファブに切り替えている。
+
 
 * InGameUI：ゲーム中表示する
 * CommonUI：タイトルとゲーム共通のUI（オプション画面）
@@ -55,7 +56,7 @@ ex：ゲーム中オプション画面を表示するとアイテムなどのUI�
 
 ***
 
-UIMasterController -> 　　
-UIBaseController(InGameUI, CommonUIなど)->　　 
-UIBasePanel(Module)Behaviour（各UI）->　　
+UIMasterController ->  
+UIBaseController(InGameUI, CommonUIなど)->  
+UIBasePanel(Module)Behaviour（各UI）->  
 UIBasePanel(Module)
