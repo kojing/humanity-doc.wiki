@@ -11,8 +11,12 @@ VR時は下記のセットをVR用のプレファブに切り替えている。
 
 ## UIBaseController
 
-InGameUIプレファブなど各グループを管理している。  
-配下のUIBasePanelBehaviour / UIBaseModuleBehaviourを操作。
+InGameUIプレファブなど各グループを管理しているベースクラス。  
+配下のUIBasePanelBehaviour / UIBaseModuleBehaviourを操作。  
+InGameUI、CommonUI、InTitleUI、それぞれに継承クラスを配置。　　
+
+
+ゲームの保存の概要
 
 * Initialize  
 AwakeのタイミングがオブジェクトのSetActiveまわりでまちまちなので、配下にいるコンポーネントの初期化を担う。
@@ -51,7 +55,7 @@ ex：ゲーム中オプション画面を表示するとアイテムなどのUI�
 
 ***
 
-UIMasterController -> 
-UIBaseController(InGameUI, CommonUIなど)-> 
-UIBasePanel(Module)Behaviour（各UI）->
- UIBasePanel(Module)
+UIMasterController -> 　　
+UIBaseController(InGameUI, CommonUIなど)->　　 
+UIBasePanel(Module)Behaviour（各UI）->　　
+UIBasePanel(Module)
