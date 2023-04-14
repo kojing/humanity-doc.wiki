@@ -1,0 +1,3 @@
+# LabCommunityUserIconList
+
+アイコンの画像とバッジの画像の管理
