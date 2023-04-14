@@ -1,8 +1,0 @@
-﻿Name,内容
-MoveOperations,移動操作関連のロジック
-RotateOperations,回転関連のロジック
-DeleteOperations,削除関連のロジック
-CloneOperations,コピー関連のロジック
-RelateOperations,スイッチ接続のロジック
-GroupOperations,グループ設定のロジック
-PathOperations,パス設定のロジック
